@@ -1,0 +1,6 @@
+{
+  "name": "SixScale",
+  "description": "Quantify and weight Downtown Toronto neighborhoods across transit, parks, noise, walkability, groceries, dining, social and cultural circles, and life-stage transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
