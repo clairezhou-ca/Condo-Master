@@ -4,7 +4,7 @@
 
 Built and shipped in 90 minutes at the **Supabase × Codex Community Builder Day (Toronto)**.
 
-🔗 **[Live Demo](https://livabilityos-1088781897988.us-west1.run.app)**
+🔗 **[Live Demo](https://livabilityos.ai.studio)**
 
 ---
 
