@@ -19,12 +19,12 @@ Choosing where to live in Downtown Toronto requires balancing competing urban tr
 ## Key Features
 
 - **6-Dimension Weighted Scoring Engine:** Dynamically adjust preference weights across six urban livability metrics to generate real-time neighborhood rankings:
-  1. **Transit Access** (TTC subway, streetcar, and GO connectivity)
-  2. **Park & Green Space** (proximity to parks, waterfront trails, and canopy cover)
-  3. **Acoustic & Noise Profile** (street traffic, nightlife density, and ambient quietness)
-  4. **Walkability** (daily errands, groceries, and pedestrian infrastructure)
-  5. **Cultural Circle** (arts, dining, community hubs, and neighborhood character)
-  6. **Life-Stage Fit** (alignment with student, young professional, or family priorities)
+  1. **Transit Access**
+  2. **Park & Green Space**
+  3. **Acoustic & Noise Profile**
+  4. **Walkability**
+  5. **Cultural Circle**
+  6. **Life-Stage Fit**
 - **Side-by-Side Scenario Comparisons:** Compare multiple neighborhoods or condo locations against custom lifestyle profiles.
 - **Cloud Persistence with Supabase:** Save, reload, and manage custom weight profiles and housing comparisons backed by PostgreSQL.
 
@@ -33,7 +33,7 @@ Choosing where to live in Downtown Toronto requires balancing competing urban tr
 ## Tech Stack
 
 - **Frontend:** React, TypeScript, Vite
-- **Backend & Database:** Supabase (`@supabase/supabase-js`, PostgreSQL, Row-Level Security)
+- **Backend & Database:** Supabase
 - **Package Manager / Tooling:** Bun, Google AI Studio
 
 ---
