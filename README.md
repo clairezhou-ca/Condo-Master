@@ -38,13 +38,3 @@ Choosing where to live in Downtown Toronto requires balancing competing urban tr
 
 ---
 
-## Getting Started
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) (v18+) or [Bun](https://bun.sh/)
-- A [Supabase](https://supabase.com/) project
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/clairezhou-ca/Condo-Master.git](https://github.com/clairezhou-ca/Condo-Master.git)
-cd Condo-Master
